@@ -1,0 +1,38 @@
+KaveriAI/
+│
+├── main.py
+├── config.py
+├── database/
+│   ├── db.py
+│   ├── models.py
+│
+├── frontend/
+│   ├── dashboard.py
+│   ├── chat_ui.py
+│   ├── settings.py
+│
+├── backend/
+│   ├── assistant.py
+│   ├── commands.py
+│   ├── automation.py
+│   ├── security.py
+│   ├── cpu_manager.py
+│   ├── file_manager.py
+│
+├── voice/
+│   ├── speech_to_text.py
+│   ├── text_to_speech.py
+│
+├── ai/
+│   ├── conversation.py
+│   ├── memory.py
+│   ├── emotion.py
+│
+├── security/
+│   ├── authentication.py
+│   ├── encryption.py
+│   ├── access_control.py
+│
+├── logs/
+├── data/
+└── requirements.txt
